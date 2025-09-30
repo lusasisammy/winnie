@@ -1,0 +1,130 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to bottom, #ffb6c1, #ffe4e9);
+  color: #333;
+  text-align: center;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  background: #ff7bb7;
+  color: #fff;
+}
+
+nav .logo {
+  font-weight: bold;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+}
+
+nav .logo i {
+  margin-right: 8px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li {
+  margin: 0 15px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+}
+
+nav .cart {
+  font-size: 18px;
+  position: relative;
+}
+
+nav .cart::after {
+  content: "0";
+  position: absolute;
+  top: -8px;
+  right: -10px;
+  background: white;
+  color: #ff7bb7;
+  font-size: 12px;
+  padding: 2px 6px;
+  border-radius: 50%;
+  font-weight: bold;
+}
+
+.hero {
+  padding: 100px 20px;
+  background: url("back1.png") no-repeat center center/cover;
+  color: white;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.5);
+}
+
+.hero h1 {
+  font-size: 48px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.hero h3 {
+  font-size: 20px;
+  color: #ffe4e9;
+  margin: 10px 0;
+}
+
+.hero p {
+  max-width: 600px;
+  margin: 15px auto;
+  font-size: 16px;
+  color: #f5f5f5;
+}
+
+.hero button {
+  background: #ff4f93;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.hero button:hover {
+  background: #ff2d6f;
+}
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin: 50px 0;
+  flex-wrap: wrap;
+}
+
+.stat-box {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  padding: 30px;
+  width: 200px;
+  text-align: center;
+}
+
+.stat-box h2 {
+  font-size: 28px;
+  color: #ff2d6f;
+  margin-bottom: 10px;
+}
+
+.stat-box p {
+  font-size: 14px;
+  color: #555;
+}
